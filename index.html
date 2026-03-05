@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome Back - Premium Login</title>
+    <!-- Modern Typography from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Remix Icons for elegant vector icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta
+      name="description"
+      content="A purely HTML/CSS responsive and user-friendly login page."
+    />
+  </head>
+  <body>
+    <!-- Animated background nodes for glassmorphic depth -->
+    <div class="background-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="login-wrapper">
+      <div class="login-container">
+        <!-- Left Info Panel with Gradient and Branding -->
+        <div class="login-info">
+          <div class="brand">
+            <i class="ri-asterisk"></i>
+            <span>Aura UI</span>
+          </div>
+          <div class="info-content">
+            <h2>Start your journey with us.</h2>
+            <p>
+              Discover a premium experience designed to be responsive,
+              accessible, and stunning on every device.
+            </p>
+          </div>
+          <div class="testimonial">
+            <div class="avatar-group">
+              <img
+                src="https://i.pravatar.cc/100?img=1"
+                alt="User 1"
+                class="avatar"
+              />
+              <img
+                src="https://i.pravatar.cc/100?img=2"
+                alt="User 2"
+                class="avatar"
+              />
+              <img
+                src="https://i.pravatar.cc/100?img=3"
+                alt="User 3"
+                class="avatar"
+              />
+            </div>
+            <span>Join 10,000+ creators</span>
+          </div>
+        </div>
+
+        <!-- Right Form Panel -->
+        <div class="login-form-wrapper">
+          <div class="form-header">
+            <h2>Welcome back!</h2>
+            <p>Please enter your details to sign in securely.</p>
+          </div>
+
+          <form action="#" class="login-form">
+            <div class="input-group">
+              <label for="email">Email address</label>
+              <div class="input-field">
+                <i class="ri-mail-line"></i>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Enter your email"
+                  required
+                  aria-label="Email address"
+                />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="password">Password</label>
+              <div class="input-field">
+                <i class="ri-lock-line"></i>
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Enter your password"
+                  required
+                  aria-label="Password"
+                />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <label class="remember-me">
+                <input type="checkbox" id="remember" />
+                <span class="checkmark"></span>
+                Remember me
+              </label>
+              <a href="#" class="forgot-pass">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn-primary">Sign In</button>
+
+            <div class="divider">
+              <span>Or continue with</span>
+            </div>
+
+            <button type="button" class="btn-secondary">
+              <i class="ri-google-fill" style="color: #db4437"></i>
+              Sign in with Google
+            </button>
+          </form>
+
+          <p class="signup-link">
+            Don't have an account? <a href="register.html">Sign up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <p>Joel Horiondo Jr. 2026</p>
+    </footer>
+  </body>
+</html>
